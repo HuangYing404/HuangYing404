@@ -1,6 +1,12 @@
 ## Hi there 👋
 
-<div align="center">
+![HuangYing404 · Signal Found — a pixel cat watches a shooting star over a mountain lake](./signal.gif)
+<details>
+<summary>🐈‍⬛ Pet the cat</summary>
+```http
+HTTP/1.1 200 OK
+Content-Type: text/purr
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&duration=3000&pause=1000&color=388BFD&center=true&width=420&lines=Hi%2C+I%27m+HuangYing404%21;Welcome+to+my+GitHub%21" />
-</div>
+purrrrrrrrrr...
+```
+</details>
