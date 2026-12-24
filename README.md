@@ -1,5 +1,5 @@
 ## Hi there 👋
 
 <p align="center">
-  <img src="./terminal-white.gif" length = "100%" width="80%" alt="Terminal" />
+  <img src="./terminal-white.gif"  width="50%" alt="Terminal" />
 </p>
